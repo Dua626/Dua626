@@ -1,6 +1,6 @@
-# Hi, I'm Dua 👋 
+# Hi there 👋 
 
-**CS Graduate | Technical Bidder | QA Engineer**
+**Technical Bidder | QA Engineer**
 
 I bridge the gap between business requirements and technical execution. 
 
