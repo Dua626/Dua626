@@ -1,4 +1,4 @@
-# Hi there 👋 
+# Hi, I'm Dua 👋 
 
 **Technical Bidder | QA Engineer**
 
