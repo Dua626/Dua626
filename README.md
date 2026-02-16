@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Dua 👋 
 
 **CS Graduate | Technical Bidder | QA Engineer**
